@@ -1,3 +1,2 @@
-print("Hello World")
-
-print("hello")
+def add(a, b):
+    return a + b
